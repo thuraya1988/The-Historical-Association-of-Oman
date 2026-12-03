@@ -1,0 +1,812 @@
+<!doctype html><html lang="ar"><head><meta charset="utf-8"><link rel="icon" type="image/png" href="../assets/favicon.png"><meta property="og:title" content="مَسَارَات عُمَان · الأطلس التاريخي والحضاري العُماني"><meta property="og:description" content="مشروع الجمعية التاريخية العُمانية لعام 2026"><meta property="og:image" content="../assets/og.png"><meta name="theme-color" content="#ee842a"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}#gLines g.feat.dim,#gMarks g.mk.dim{opacity:.16}
+#gLines g.feat.hl .r-core{stroke-width:3.2px}
+.need-grp{margin:18px 0 6px;font-size:15px}
+.need-tbl td{vertical-align:top}
+
+.ohs-chip{background:#F6F1E8;border-radius:10px;padding:3px 8px;display:inline-flex;align-items:center;line-height:0;box-shadow:0 0 0 1px rgba(240,145,47,.6)}
+.ohs-chip img{height:40px;width:auto;display:block}
+header .ohs-chip{margin-inline-start:auto}
+#intro .ohs-chip{position:absolute;top:max(18px,env(safe-area-inset-top,0px));left:max(18px,env(safe-area-inset-left,0px));padding:8px 14px;border-radius:16px;z-index:2}#intro .ohs-chip img{height:84px}
+#intro .intro-proj{display:inline-block;font-size:14px;color:#F6F1E8;border:1px solid #F0912F;border-radius:30px;padding:4px 14px;margin:2px 0 12px}
+#intro .intro-credit{font-size:12px;color:var(--muted);margin-top:16px}
+.about-brand{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:22px}
+.about-brand .ohs-chip img{height:64px}
+@media (max-width:700px){header .ohs-chip{display:none}#intro .ohs-chip img{height:60px}}
+.card-credit{margin:16px 0 4px;padding-top:10px;border-top:1px solid rgba(240,145,47,.55);font-size:12px;color:var(--muted);line-height:1.7}
+</style></head><body>
+<title>مسارات عُمان</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Reem+Kufi:wght@500;700&display=swap">
+<style>
+/* Layout: full-screen night chart of the Indian Ocean; era timeline along the bottom, era+layers panel at the reading start (right), source card at the end (left). Deliberately single dark neon look, matching the Google Earth file. */
+:root{
+  --night:#05080F; --deep:#0A1220; --panel:rgba(9,16,29,.92); --line:rgba(120,190,255,.16);
+  --text:#E7EEF6; --muted:#8FA3B8; --neon:#3FE0C5; --gold:#FFD54A; --ink-old:#E9C98A; --parch:#2A2013; --parch-edge:#4A3920;
+  --land:#0E1A2A; --land-edge:#22374F; --gov:#B39DDB; --warn:#FFD54A; --ok:#2BD27A;
+  --f-display:"Reem Kufi","IBM Plex Sans Arabic",Tahoma,sans-serif;
+  --f-body:"IBM Plex Sans Arabic",Tahoma,Arial,sans-serif;
+  --f-old:"Amiri","Times New Roman",serif;
+  color-scheme:dark;
+}
+html,body{height:100%}
+body{background:var(--night);color:var(--text);font-family:var(--f-body);overflow:hidden;margin:0}
+*{box-sizing:border-box}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--neon);outline-offset:2px}
+a{color:var(--neon)}
+#app{position:relative;height:100%;display:grid;grid-template-rows:auto 1fr auto;grid-template-columns:minmax(0,1fr)}
+
+/* top bar */
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));background:linear-gradient(to bottom,rgba(5,8,15,.98),rgba(5,8,15,.85));border-bottom:1px solid var(--line);z-index:20}
+.brand{display:flex;align-items:baseline;gap:10px;min-width:0}
+.brand h1{font-family:var(--f-display);font-weight:700;font-size:22px;margin:0;letter-spacing:.5px;color:#fff;text-shadow:0 0 18px rgba(63,224,197,.55)}
+.brand small{color:var(--muted);font-size:12px}
+nav.tabs{display:flex;gap:4px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:3px}
+nav.tabs button{background:none;border:0;padding:5px 14px;border-radius:999px;cursor:pointer;color:var(--muted);font-size:13px}
+nav.tabs button[aria-selected="true"]{background:rgba(63,224,197,.16);color:#fff}
+.search{position:relative;margin-inline-start:auto;min-width:0;flex:0 1 280px}
+.search input{width:100%;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-size:13px}
+.search ul{position:absolute;inset-inline:0;top:110%;list-style:none;margin:0;padding:4px;background:var(--panel);border:1px solid var(--line);border-radius:10px;max-height:320px;overflow:auto;z-index:40}
+.search li button{display:flex;gap:8px;align-items:center;width:100%;text-align:start;background:none;border:0;padding:7px 8px;border-radius:7px;cursor:pointer;font-size:13px}
+.search li button:hover,.search li button:focus{background:rgba(63,224,197,.12)}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;box-shadow:0 0 8px currentColor;background:currentColor}
+
+/* map */
+#stage{position:relative;overflow:hidden;min-height:0}
+#map{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;background:radial-gradient(ellipse at 60% 40%,#0B1730 0%,var(--night) 70%)}
+#map:active{cursor:grabbing}
+.land-old{fill:var(--parch);stroke:var(--parch-edge);stroke-width:.6;vector-effect:non-scaling-stroke}
+.land-mod{fill:var(--land);stroke:var(--land-edge);stroke-width:.6;vector-effect:non-scaling-stroke}
+.land-mod.oman{fill:#13243A}
+.land-old.oman{fill:#3A2B15}
+.gov{fill:none;stroke:var(--gov);stroke-opacity:.75;stroke-width:1;vector-effect:non-scaling-stroke}
+.gov-glow{fill:none;stroke:var(--gov);stroke-opacity:.18;stroke-width:5;vector-effect:non-scaling-stroke}
+.graticule{fill:none;stroke:rgba(120,190,255,.06);stroke-width:1;vector-effect:non-scaling-stroke}
+.old-grat{stroke:rgba(233,201,138,.10)}
+.r{fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.r-glow{stroke-width:9;stroke-opacity:.13}
+.r-mid{stroke-width:4;stroke-opacity:.33}
+.r-core{stroke-width:1.7}
+.r-flow{stroke-width:2.2;stroke:#fff;stroke-opacity:.75;stroke-dasharray:2 14;animation:flow 1.6s linear infinite}
+.r-dash{stroke-dasharray:6 6}
+@keyframes flow{to{stroke-dashoffset:-32}}
+.feat{cursor:pointer}
+.feat:hover .r-core{stroke-width:3}
+.mk{cursor:pointer}
+.mk .halo{opacity:.25}
+.mk:hover .halo{opacity:.55}
+.lbl{font-size:12px;fill:#fff;paint-order:stroke;stroke:rgba(5,8,15,.9);stroke-width:3px;pointer-events:none;font-family:var(--f-body)}
+.lbl-old{font-family:var(--f-old);font-size:16px;font-weight:700;fill:var(--ink-old);paint-order:stroke;stroke:#140E06;stroke-width:3.5px;pointer-events:none}
+.lbl-old-src{font-family:var(--f-body);font-size:9.5px;fill:#BFA36E;paint-order:stroke;stroke:#140E06;stroke-width:3px;pointer-events:none}
+.lbl-mod{font-size:12px;fill:#D9CCF5;paint-order:stroke;stroke:#05080F;stroke-width:3px;pointer-events:none;font-weight:600}
+.lbl-gov{font-size:10px;fill:#9E8CC9;paint-order:stroke;stroke:#05080F;stroke-width:3px;pointer-events:none}
+.dc{display:none}
+
+/* compare swipe */
+#swipe{position:absolute;top:0;bottom:0;width:0;z-index:6;pointer-events:none}
+#swipe .bar{position:absolute;top:0;bottom:0;left:-1px;width:2px;background:linear-gradient(var(--ink-old),var(--gov));box-shadow:0 0 14px rgba(233,201,138,.7)}
+#swipe .knob{position:absolute;top:50%;left:0;transform:translate(-50%,-50%);pointer-events:auto;cursor:ew-resize;background:var(--panel);border:1px solid var(--ink-old);border-radius:999px;padding:6px 10px;font-size:12px;white-space:nowrap;display:flex;gap:10px;touch-action:none}
+#swipe .knob b{font-weight:600}
+#swipe .knob .o{color:var(--ink-old)} #swipe .knob .m{color:var(--gov)}
+
+/* side panel (reading start = right) */
+#side{position:absolute;top:12px;inset-inline-start:max(12px,env(safe-area-inset-right,0px));width:330px;max-height:calc(100% - 24px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:16px;z-index:10;backdrop-filter:blur(10px);display:flex;flex-direction:column}
+.era-box{padding:16px 16px 12px;border-bottom:1px solid var(--line)}
+.era-kicker{font-size:11px;letter-spacing:.5px;color:var(--muted)}
+.era-name{font-family:var(--f-display);font-size:24px;margin:2px 0 0;line-height:1.3;text-wrap:balance}
+.era-years{font-weight:600;font-size:13px}
+.era-text{font-size:13px;line-height:1.85;color:#C9D6E3;margin:8px 0 6px}
+.era-src{display:flex;flex-wrap:wrap;gap:5px;margin:0;padding:0;list-style:none}
+.era-src li{font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:#BFD0E2}
+.era-count{font-size:12px;color:var(--muted);margin-top:8px;font-variant-numeric:tabular-nums}
+.box{padding:12px 16px;border-bottom:1px solid var(--line)}
+.box h3{font-size:12px;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.3px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:rgba(255,255,255,.04);border-radius:10px;padding:3px}
+.seg button{background:none;border:0;border-radius:8px;padding:6px 4px;cursor:pointer;font-size:12.5px;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:rgba(233,201,138,.16);color:#fff}
+.layers{display:grid;gap:2px}
+.layer{display:flex;align-items:center;gap:10px;padding:6px 6px;border-radius:8px;cursor:pointer;font-size:13.5px}
+.layer:hover{background:rgba(255,255,255,.04)}
+.layer input{position:absolute;opacity:0;pointer-events:none}
+.sw{width:26px;height:4px;border-radius:2px;flex:none;box-shadow:0 0 10px currentColor;background:currentColor;transition:opacity .2s}
+.layer input:not(:checked)~.sw{opacity:.18;box-shadow:none}
+.layer input:not(:checked)~.ln{color:var(--muted);text-decoration:line-through}
+.layer input:focus-visible~.ln{outline:2px solid var(--neon)}
+.ln{flex:1}
+.lc{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.side-foot{padding:12px 16px;font-size:12px;color:var(--muted);line-height:1.7}
+#sideToggle{display:none}
+
+/* card (reading end = left) */
+#card{position:absolute;top:12px;inset-inline-end:max(12px,env(safe-area-inset-left,0px));width:460px;max-height:calc(100% - 24px);overflow:auto;z-index:12;border-radius:16px;border:1px solid var(--line);background:#0B0F16;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#card .bar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:8px 10px;background:rgba(11,15,22,.96);border-bottom:1px solid var(--line);z-index:1}
+#card .bar span{font-size:12px;color:var(--muted)}
+#card .x{background:rgba(255,255,255,.06);border:0;border-radius:8px;padding:4px 12px;cursor:pointer}
+#card .body{padding:10px}
+#card .body>div{max-width:100%!important}
+#card img{max-width:100%;height:auto}
+
+/* timeline */
+footer{position:relative;z-index:20;background:linear-gradient(to top,rgba(5,8,15,.99),rgba(5,8,15,.9));border-top:1px solid var(--line);padding-block:8px 10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;gap:10px;align-items:stretch}
+.tl-ctrl{display:flex;flex-direction:column;gap:4px;flex:none}
+.tl-ctrl button{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:9px;padding:5px 10px;cursor:pointer;font-size:12px;white-space:nowrap}
+.tl-ctrl button[aria-pressed="true"]{border-color:var(--neon);color:#fff;background:rgba(63,224,197,.14)}
+.tl{flex:1;min-width:0;overflow-x:auto;scrollbar-width:thin}
+.tl ol{list-style:none;margin:0;padding:0 0 2px;display:grid;grid-template-columns:repeat(14,minmax(92px,1fr));gap:4px;position:relative}
+.tl ol::before{content:"";position:absolute;inset-inline:6px;top:15px;height:2px;background:linear-gradient(to left,#D4A373,#E6B85C,#C9A7FF,#1DE9B6,#4DD0A0,#FFB300,#FF9E40,#F0C05A,#FF3D57,#7CFF6B,#00E5FF,#81D4FA,#FF80AB,#B39DDB);opacity:.45}
+.tl li button{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:1px;width:100%;text-align:start;background:none;border:0;border-radius:9px;padding:24px 6px 4px;cursor:pointer}
+.tl li button::before{content:"";position:absolute;top:10px;inset-inline-start:6px;width:12px;height:12px;border-radius:50%;background:var(--night);border:2px solid var(--c)}
+.tl li button[aria-pressed="true"]{background:rgba(255,255,255,.06)}
+.tl li button[aria-pressed="true"]::before{background:var(--c);box-shadow:0 0 12px var(--c),0 0 3px #fff}
+.tl .t1{font-size:12.5px;font-weight:600;line-height:1.35;color:#fff}
+.tl .t2{font-size:10.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* HUD + warp */
+#warp{position:absolute;inset:0;z-index:30;pointer-events:none}
+#hud{position:absolute;left:50%;top:22%;transform:translate(-50%,-50%);z-index:31;text-align:center;pointer-events:none;opacity:0;transition:opacity .35s}
+#hud.on{opacity:1}
+#hud .y{font-family:var(--f-body);font-size:15px;letter-spacing:2px;color:var(--c,#fff)}
+#hud .n{font-family:var(--f-display);font-size:clamp(30px,6vw,64px);color:#fff;text-shadow:0 0 30px var(--c,#3FE0C5),0 0 6px var(--c,#3FE0C5);white-space:nowrap}
+#tip{position:absolute;z-index:25;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:12.5px;white-space:nowrap}
+
+/* library + about views */
+.view{position:absolute;inset:0;overflow:auto;background:var(--night);z-index:15;padding-block:24px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto}
+.view h2{font-family:var(--f-display);font-size:30px;margin:0 0 6px;text-wrap:balance}
+.lead{color:#C2D0DE;line-height:1.9;max-width:68ch;margin:0 0 18px}
+.stats{display:flex;flex-wrap:wrap;gap:22px;margin:0 0 18px}
+.stat b{display:block;font-family:var(--f-display);font-size:30px;color:#fff;font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chip{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:12.5px;cursor:pointer}
+.chip[aria-pressed="true"]{border-color:var(--neon);background:rgba(63,224,197,.12);color:#fff}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:13px}
+th,td{padding:10px 12px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+th{font-size:11.5px;color:var(--muted);font-weight:600;background:rgba(255,255,255,.03);position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+.st{display:inline-block;border-radius:999px;padding:1px 10px;font-size:11.5px;font-weight:600;white-space:nowrap}
+.st.v{background:rgba(43,210,122,.15);color:var(--ok)}
+.st.n{background:rgba(255,213,74,.14);color:var(--warn)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:18px 0}
+.col{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.02);min-width:0}
+.col h3{margin:0 0 8px;font-size:16px}
+.col p,.col li{font-size:13.5px;line-height:1.9;color:#C9D6E3}
+.col ul{margin:0;padding-inline-start:18px}
+.conf{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.cta{display:inline-block;margin-top:10px;padding:8px 16px;border-radius:10px;border:1px solid var(--neon);color:#fff;text-decoration:none;background:rgba(63,224,197,.12)}
+
+/* evidence matrix */
+.tierchip{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:7px;font-weight:700;font-size:12px;font-family:var(--f-body)}
+.tA{background:rgba(43,210,122,.2);color:#5BEA9A}.tB{background:rgba(63,224,197,.18);color:#5FE7D0}.tC{background:rgba(120,190,255,.18);color:#8EC8FF}
+.tD{background:rgba(196,92,255,.18);color:#D79BFF}.tE{background:rgba(255,213,74,.16);color:#FFD54A}.tF{background:rgba(255,165,31,.16);color:#FFB860}.tG{background:rgba(255,59,59,.16);color:#FF8A8A}.tx{background:rgba(255,255,255,.06);color:var(--muted)}
+.lv{display:inline-block;border-radius:999px;padding:1px 9px;font-size:11.5px;font-weight:600;white-space:nowrap}
+.lv-high{background:rgba(43,210,122,.15);color:var(--ok)}.lv-medium{background:rgba(255,213,74,.14);color:var(--warn)}.lv-low{background:rgba(255,90,90,.15);color:#FF8A8A}.lv-gap{background:rgba(255,138,0,.14);color:#FFB15A}.lv-route,.lv-open{background:rgba(255,255,255,.06);color:var(--muted)}
+.flag{display:inline-block;font-size:11px;color:#FFB860;margin-top:4px}
+.ev-list{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.ev-list li{font-size:12.5px;line-height:1.7}
+.ev-list .s{color:#E9EEF5;font-weight:600}
+.ev-list .pg{color:var(--gold);font-variant-numeric:tabular-nums}
+details.ex summary{cursor:pointer;color:var(--muted);font-size:12px}
+details.ex div{font-size:12.5px;color:#C9D6E3;line-height:1.8;margin-top:4px}
+.mx td:first-child{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
+.mx .ttl{font-weight:600;color:#fff}
+.mx .clm{font-size:12.5px;color:#BFD0E2;line-height:1.75;margin-top:2px}
+.go-map{background:none;border:1px solid var(--line);border-radius:8px;padding:3px 9px;font-size:12px;cursor:pointer;white-space:nowrap}
+.pyr{display:grid;gap:4px;max-width:640px;margin:8px 0 18px}
+.pyr div{display:flex;gap:10px;align-items:center;font-size:13px}
+.qa li{font-size:13px;line-height:1.9;color:#C9D6E3}
+.cnt{color:var(--muted);font-size:12px;margin:6px 0 10px}
+
+/* story mode */
+body.presenting #side,body.presenting #sideToggle,body.presenting footer,body.presenting header .search{display:none!important}
+#storybar{position:absolute;inset-inline:max(14px,env(safe-area-inset-left,0px));bottom:14px;z-index:22;background:linear-gradient(135deg,rgba(9,16,29,.96),rgba(14,10,22,.96));border:1px solid rgba(233,201,138,.35);border-radius:18px;padding:14px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 18px;box-shadow:0 20px 60px rgba(0,0,0,.55)}
+#storybar .k{font-size:12px;color:var(--ink-old);letter-spacing:.5px}
+#storybar h2{font-family:var(--f-display);font-size:clamp(20px,2.6vw,30px);margin:2px 0 4px;line-height:1.3;text-wrap:balance}
+#storybar p{margin:0;font-size:14px;line-height:1.9;color:#D8E2EC;max-width:80ch}
+#storybar .srcs{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+#storybar .srcs span{font-size:11px;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:#BFD0E2}
+#storybar .ctl{display:flex;flex-direction:column;gap:6px;align-items:stretch;justify-content:center}
+#storybar .ctl button{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:10px;padding:7px 14px;cursor:pointer;font-size:13px;white-space:nowrap}
+#storybar .ctl .nx{border-color:var(--ink-old);color:#fff;background:rgba(233,201,138,.14)}
+#storybar .dots{grid-column:1/-1;display:flex;gap:5px;flex-wrap:wrap}
+#storybar .dots button{width:22px;height:6px;border-radius:3px;border:0;background:rgba(255,255,255,.14);cursor:pointer;padding:0}
+#storybar .dots button[aria-current="true"]{background:var(--ink-old)}
+.st-old{font-family:var(--f-old);font-size:22px;font-weight:700;fill:var(--ink-old);paint-order:stroke;stroke:#140E06;stroke-width:4px}
+.st-prev{font-family:var(--f-old);font-size:13px;fill:#BFA36E;paint-order:stroke;stroke:#140E06;stroke-width:3px;text-decoration:line-through}
+.st-now{font-size:12.5px;font-weight:600;fill:#D9CCF5;paint-order:stroke;stroke:#05080F;stroke-width:3px;opacity:0;transition:opacity .8s}
+.st-show .st-now{opacity:1}
+.st-pin{fill:var(--ink-old);stroke:#140E06;stroke-width:1.5}
+.voy{pointer-events:none}
+.sv{max-width:1080px;margin:0 auto}
+.chapters{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:14px 0 22px;padding:0;list-style:none}
+.chapters button{width:100%;text-align:start;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.chapters button:hover{border-color:var(--ink-old)}
+.chapters .n{font-size:11px;color:var(--ink-old)}
+.chapters .t{font-weight:600;color:#fff}
+.chapters .y{font-size:11.5px;color:var(--muted)}
+.namechain{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.namechain .nm{font-family:var(--f-old);font-size:17px;color:var(--ink-old)}
+.namechain .ar{color:var(--muted);font-size:12px}
+.namechain .td{font-weight:600;color:#D9CCF5}
+.mapcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:12px 0}
+.mapcard{border:1px solid var(--line);border-radius:14px;padding:14px;background:rgba(255,255,255,.02);min-width:0}
+.mapcard h3{margin:0 0 2px;font-size:15px}
+.mapcard .o{font-size:12px;color:var(--muted);direction:ltr;text-align:end}
+.mapcard dl{margin:8px 0;display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:12.5px}
+.mapcard dt{color:var(--muted)}.mapcard dd{margin:0;color:#D8E2EC}
+.big-cta{font-family:var(--f-display);font-size:18px;padding:10px 26px;border-radius:999px;border:1px solid var(--ink-old);background:rgba(233,201,138,.14);color:#fff;cursor:pointer}
+@media (max-width:820px){#storybar{grid-template-columns:1fr;bottom:8px;max-height:56%;overflow:auto}#storybar .ctl{flex-direction:row;flex-wrap:wrap}#storybar p{font-size:13px}}
+
+/* intro */
+#intro{position:fixed;inset:0;z-index:100;background:#02040A;display:grid;place-items:center;overflow:hidden}
+#intro canvas{position:absolute;inset:0;width:100%;height:100%}
+.intro-copy{position:relative;text-align:center;padding-inline:max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:40vh}
+.intro-copy h2{font-family:var(--f-display);font-size:clamp(34px,7vw,74px);margin:0;color:#fff;text-shadow:0 0 34px rgba(63,224,197,.7);line-height:1.15}
+.intro-copy p{margin:0;color:#BFD0E2;font-size:clamp(13px,1.6vw,16px);max-width:60ch;line-height:1.8}
+.intro-copy .go{margin-top:10px;font-family:var(--f-display);font-size:19px;padding:11px 28px;border-radius:999px;border:1px solid var(--neon);background:rgba(63,224,197,.14);color:#fff;cursor:pointer;box-shadow:0 0 30px rgba(63,224,197,.35)}
+.intro-copy .skip{background:none;border:0;color:var(--muted);cursor:pointer;font-size:12.5px;text-decoration:underline}
+#intro.fade{opacity:0;transition:opacity .6s}
+
+@media (max-width:820px){
+  .brand small{display:none}
+  .brand h1{font-size:18px}
+  #hud .n{white-space:normal;width:90vw;font-size:30px}
+  nav.tabs button{padding:4px 9px;font-size:12px}
+  header{gap:8px}
+  .search{flex-basis:100%;order:3}
+  #side{display:none;width:auto;inset-inline:10px;top:10px;max-height:62%}
+  #side.open{display:flex}
+  #sideToggle{display:inline-block;position:absolute;top:10px;inset-inline-start:max(10px,env(safe-area-inset-right,0px));z-index:11;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:7px 12px;cursor:pointer;font-size:13px}
+  #card{inset-inline:8px;width:auto;top:auto;bottom:8px;max-height:62%}
+  .tl ol{grid-template-columns:repeat(14,96px)}
+}
+@media (prefers-reduced-motion:reduce){.r-flow{animation:none}#hud{transition:none}}
+#intro .intro-sub{font-family:var(--f-display);font-size:20px;color:#FFD54A;margin:-4px 0 2px}
+#intro .intro-en{font-size:14px;letter-spacing:.6px;color:var(--muted);margin-bottom:10px}
+</style>
+
+<div id="app" dir="rtl" lang="ar">
+  <header>
+    <div class="brand"><h1>مَسَارَات عُمَان</h1><small title="Oman Historical and Cultural Routes Atlas">الأطلس التاريخي والحضاري العُماني</small></div>
+    <nav class="tabs" role="tablist" aria-label="أقسام الأطلس">
+      <button role="tab" data-view="map" aria-selected="true">الخريطة</button>
+      <button role="tab" data-view="story" aria-selected="false">حكاية الخريطة</button>
+      <button role="tab" data-view="evidence" aria-selected="false">مصفوفة الأدلة</button>
+      <button role="tab" data-view="sources" aria-selected="false">مكتبة المصادر</button>
+      <button role="tab" data-view="about" aria-selected="false">عن الأطلس</button>
+    </nav>
+    <div class="search"><input id="q" type="search" placeholder="ابحث: صحار، ذات عرق، الباروني…" aria-label="بحث في الأطلس" autocomplete="off"><ul id="qres" hidden></ul></div>
+    <div class="ohs-chip" title="الجمعية التاريخية العُمانية"><img src="files/ohs_logo.png" alt="شعار الجمعية التاريخية العُمانية"></div>
+  </header>
+
+  <div id="stage">
+    <svg id="map" role="img" aria-label="خريطة تفاعلية لعمان والمحيط الهندي"></svg>
+    <div id="swipe" hidden><div class="bar"></div><div class="knob" id="knob" dir="ltr"><b class="m">◀ اليوم</b><b class="o">قديماً ▶</b></div></div>
+    <canvas id="warp"></canvas>
+    <div id="hud"><div class="y"></div><div class="n"></div></div>
+    <div id="tip" hidden></div>
+
+    <button id="sideToggle" aria-expanded="false" aria-controls="side">الحقبة والطبقات</button>
+    <aside id="side" aria-label="الحقبة والطبقات">
+      <div class="era-box" id="eraBox"></div>
+      <div class="box"><h3>الخريطة الأساس</h3>
+        <div class="seg" role="group" aria-label="الخريطة الأساس">
+          <button data-mode="old" aria-pressed="false">قديمة</button>
+          <button data-mode="cmp" aria-pressed="true">مقارنة</button>
+          <button data-mode="mod" aria-pressed="false">حديثة</button>
+        </div>
+      </div>
+      <div class="box"><h3>الطبقات</h3><div class="layers" id="layers"></div></div>
+      <div class="box"><h3>خرائط تاريخية فوق الأطلس</h3><div class="layers" id="hist"></div></div>
+      <div class="side-foot">اضغطي أي خط أو علامة لفتح بطاقة المصدر. الخطوط المتقطعة مسارات غير مكتملة التوثيق، والأقواس رحلات بحرية أو حملات معروفة البداية والنهاية فقط.</div>
+    </aside>
+
+    <section id="card" hidden aria-live="polite"><div class="bar"><span id="cardLayer"></span><button class="x" id="cardX">إغلاق</button></div><div class="body" id="cardBody"></div></section>
+
+    <section class="view" id="v-story" hidden></section>
+    <section class="view" id="v-evidence" hidden></section>
+    <section id="storybar" hidden aria-live="polite"></section>
+    <section class="view" id="v-sources" hidden></section>
+    <section class="view" id="v-about" hidden></section>
+  </div>
+
+  <footer>
+    <div class="tl-ctrl">
+      <button id="allEras" aria-pressed="false">كل الحقب</button>
+      <button id="play" aria-pressed="false">▶ تشغيل</button>
+    </div>
+    <nav class="tl" aria-label="الخط الزمني"><ol id="tl"></ol></nav>
+  </footer>
+</div>
+
+<div id="intro" dir="rtl" lang="ar">
+  <canvas id="globe"></canvas>
+  <div class="ohs-chip"><img src="files/ohs_logo.png" alt="شعار الجمعية التاريخية العُمانية"></div>
+  <div class="intro-copy">
+    <h2>مَسَارَات عُمَان</h2>
+    <div class="intro-sub">الأطلس التاريخي والحضاري العُماني</div>
+    <div class="intro-en" dir="ltr" lang="en">Oman Historical and Cultural Routes Atlas</div>
+    <div class="intro-proj">مشروع الجمعية التاريخية العُمانية لعام 2026</div>
+    <p>من مقابر مجان في الألف الثالث قبل الميلاد إلى طريق الربع الخالي سنة 2021: طرق الحج والعمرة، والتجارة واللبان والتمور والخيل، وطلب العلم، والهجرة والاستيطان، ورحلات الرحالة، وكل معلومة بمصدرها وصفحتها.</p>
+    <button class="go" id="go">ابدأ الرحلة عبر الزمن</button>
+    <button class="skip" id="skip">ادخل الخريطة مباشرة</button>
+    <div class="intro-credit">عمل لجنة تقنية المعلومات · ثرياء محمد علي الناعبية<br>مسارات الحج والعمرة بالتشارك مع سارة ناصر الجعفرية</div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script>
+const LAYERS=[
+ {k:"trade",n:"التجارة البحرية",c:"#FFB300"},
+ {k:"luban",n:"طريق اللبان",c:"#F2C14E"},
+ {k:"tamr",n:"تجارة التمور",c:"#D9895B"},
+ {k:"khayl",n:"طريق الخيل العربية",c:"#FF8A65"},
+ {k:"hijra",n:"الاستيطان والهجرة العُمانية",c:"#AED581"},
+ {k:"rahhala",n:"رحلات الرحالة",c:"#80CBC4"},
+ {k:"hudud",n:"تطور الحدود",c:"#4FC3F7"},
+ {k:"politics",n:"الدول والإمامات",c:"#FF80AB"},
+ {k:"islam",n:"فجر الإسلام",c:"#1DE9B6"},
+ {k:"portuguese",n:"البرتغاليون واليعاربة",c:"#FF3D57"},
+ {k:"zanzibar",n:"زنجبار وشرق أفريقيا",c:"#00E5FF"},
+ {k:"hajj",n:"طرق الحج والعمرة",c:"#FFD54A"},
+ {k:"miqat",n:"المواقيت",c:"#F5F5F5"},
+ {k:"aflaj",n:"الأفلاج",c:"#4FC3F7"},
+ {k:"ilm",n:"طرق طلب العلم",c:"#FFF59D"},
+ {k:"modern",n:"سلطنة عُمان الحديثة",c:"#B39DDB"},
+];
+let ERA_C=[];
+const MODERN_CITIES=[["مسقط",58.41,23.59],["صحار",56.71,24.35],["نزوى",57.53,22.93],["صلالة",54.09,17.02],["صور",59.53,22.57],["عبري",56.52,23.23],["خصب",56.24,26.18],["الدقم",57.70,19.67],["البريمي",55.79,24.25],["هيماء",56.28,19.96],["سمائل",57.94,23.30],["مكة المكرمة",39.83,21.42],["جدة",39.19,21.49],["الرياض",46.72,24.71],["الهفوف",49.59,25.38]];
+const INTAKE="";
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const S={era:10,all:false,mode:"cmp",on:new Set(LAYERS.map(l=>l.k)),k:1,t:d3.zoomIdentity,swipeX:null};
+let DATA,GEO,proj,path,svg,world,zoom,W=0,H=0;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const span=f=>[Math.min(...f.eras),Math.max(...f.eras)];
+const inGrp=f=>!!S.grp&&(f.id===S.grp||(f.groups||[]).includes(S.grp));
+const visible=f=>inGrp(f)||S.on.has(f.layer)&&(S.all||(()=>{const[a,b]=span(f);return S.era>=a&&S.era<=b})());
+
+Promise.all([fetch("data/atlas.json").then(r=>r.json()),fetch("data/geo.json").then(r=>r.json())]).then(([d,g])=>{DATA=d;GEO=g;DATA.eras.forEach(e=>{ERA_C[e.id]=e.color;ERA_FRAME[e.id]=e.frame});init();}).catch(e=>{document.getElementById("stage").insertAdjacentHTML("beforeend",`<p style="position:absolute;inset:40% 0 auto;text-align:center">تعذّر تحميل بيانات الأطلس. أعيدي تحميل الصفحة.</p>`)});
+
+function init(){
+  const countries=topojson.feature(GEO,GEO.objects.countries), govs=topojson.feature(GEO,GEO.objects.gov);
+  GEO.countriesF=countries; GEO.govF=govs;
+  buildMap(countries,govs); buildTimeline(); buildLayers(); buildHist(); buildSources(); buildEvidence(); buildStoryView(); buildAbout(); bindUI();
+  setEra(S.era,false); setMode("cmp"); startIntro(countries);
+}
+
+/* ---------------- map ---------------- */
+function buildMap(countries,govs){
+  svg=d3.select("#map");
+  const VW=1600,VH=1000;
+  proj=d3.geoMercator().fitExtent([[0,0],[VW,VH]],{type:"Feature",geometry:{type:"Polygon",coordinates:[[[26,-14],[122,-14],[122,42],[26,42],[26,-14]]]}});
+  path=d3.geoPath(proj);
+  const defs=svg.append("defs");
+  defs.append("clipPath").attr("id","clipMod").attr("clipPathUnits","userSpaceOnUse").append("rect").attr("id","clipRect").attr("y",-1e5).attr("height",2e5);
+  world=svg.append("g").attr("id","world");
+  const grat=d3.geoGraticule().step([5,5])();
+  const old=world.append("g").attr("id","gOld");
+  old.append("rect").attr("x",-5000).attr("y",-5000).attr("width",12000).attr("height",12000).attr("fill","#120D07");
+  old.append("path").attr("class","graticule old-grat").attr("d",path(grat));
+  old.selectAll("path.land-old").data(countries.features).join("path").attr("class",d=>"land-old"+(d.properties.name==="Oman"?" oman":"")).attr("d",path);
+  old.append("g").attr("id","oldNames");
+  const mod=world.append("g").attr("id","gMod");
+  mod.append("rect").attr("x",-5000).attr("y",-5000).attr("width",12000).attr("height",12000).attr("fill","#060B16");
+  mod.append("path").attr("class","graticule").attr("d",path(grat));
+  mod.selectAll("path.land-mod").data(countries.features).join("path").attr("class",d=>"land-mod"+(d.properties.name==="Oman"?" oman":"")).attr("d",path);
+  mod.selectAll("path.gov-glow").data(govs.features).join("path").attr("class","gov-glow").attr("d",path);
+  mod.selectAll("path.gov").data(govs.features).join("path").attr("class","gov").attr("d",path);
+  const ml=mod.append("g").attr("id","modLabels");
+  govs.features.forEach(f=>{const c=path.centroid(f);ml.append("g").attr("class","sc").attr("data-x",c[0]).attr("data-y",c[1]).attr("data-min",2.2).append("text").attr("class","lbl-gov").attr("text-anchor","middle").attr("y",14).text(f.properties.ar.replace("محافظة ",""))});
+  MODERN_CITIES.forEach(([n,lo,la])=>{const p=proj([lo,la]);const g=ml.append("g").attr("class","sc").attr("data-x",p[0]).attr("data-y",p[1]).attr("data-min",1.2);g.append("circle").attr("r",2.5).attr("fill","#D9CCF5");g.append("text").attr("class","lbl-mod").attr("x",-5).attr("y",4).attr("text-anchor","end").text(n)});
+  world.append("g").attr("id","gHist"); world.append("g").attr("id","gLines"); world.append("g").attr("id","gMarks"); world.append("g").attr("id","gVoy"); world.append("g").attr("id","storyNames");
+  drawFeatures();
+  zoom=d3.zoom().scaleExtent([.6,8000]).on("zoom",e=>{S.t=e.transform;S.k=e.transform.k;world.attr("transform",e.transform);rescale();placeSwipe()});
+  svg.call(zoom).on("dblclick.zoom",null);
+  resize(); addEventListener("resize",resize);
+  frame([[34,8],[64,32]],0);
+}
+function resize(){const r=$("#stage").getBoundingClientRect();W=r.width;H=r.height;svg.attr("viewBox",null);const c=$("#warp");c.width=W*devicePixelRatio;c.height=H*devicePixelRatio;c.style.width=W+"px";c.style.height=H+"px";if(S.swipeX==null)S.swipeX=W*.5;placeSwipe()}
+function frame(b,dur=900){
+  const p0=proj(b[0]),p1=proj([b[1][0],b[1][1]]);
+  const x0=Math.min(p0[0],p1[0]),x1=Math.max(p0[0],p1[0]),y0=Math.min(p0[1],p1[1]),y1=Math.max(p0[1],p1[1]);
+  const pres=document.body.classList.contains("presenting");
+  const wide=W>820, padL=wide&&!$("#card").hidden?480:30, padR=wide&&!pres?360:20;
+  const aw=Math.max(80,W-padL-padR), ah=Math.max(80,pres?H-(wide?230:330):H-40);
+  const k=Math.min(8000,.92*Math.min(aw/Math.max(0.01,x1-x0),ah/Math.max(0.01,y1-y0)));
+  const cx=padL+aw/2, cy=pres?20+ah/2:H/2;
+  const t=d3.zoomIdentity.translate(cx-k*(x0+x1)/2,cy-k*(y0+y1)/2).scale(k);
+  (dur&&!RM?svg.transition().duration(dur):svg).call(zoom.transform,t);
+}
+function arcPath(a,b){
+  const p=proj(a),q=proj(b),mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2,dx=q[0]-p[0],dy=q[1]-p[1],L=Math.hypot(dx,dy)||1,o=.24*L;
+  return `M${p[0]},${p[1]}Q${mx-dy/L*o},${my+dx/L*o} ${q[0]},${q[1]}`;
+}
+const SHAPES={
+  star:"M0,-8L2.2,-2.6L8,-2.5L3.4,1.2L5,7L0,3.6L-5,7L-3.4,1.2L-8,-2.5L-2.2,-2.6Z",
+  fort:"M-6,-6H6V6H-6Z", port:"M0,-6A6,6 0 1,1 0,6A6,6 0 1,1 0,-6Z", dhow:"M-7,2L7,2L4,6L-4,6Z M0,-8L0,2L6,0Z",
+  rose:"M0,-9L2,-2L9,0L2,2L0,9L-2,2L-9,0L-2,-2Z", ship:"M-7,1H7L4,6H-4Z M-3,-6H3V1H-3Z", wind:"M0,-6A6,6 0 1,1 0,6A6,6 0 1,1 0,-6Z",
+  node:"M0,-4.5A4.5,4.5 0 1,1 0,4.5A4.5,4.5 0 1,1 0,-4.5Z", town:"M0,-8L7,-4V4L0,8L-7,4V-4Z M0,-3.5L3,-1.75V1.75L0,3.5L-3,1.75V-1.75Z", mecca:"M0,-9L9,0L0,9L-9,0Z", falaj:"M0,-8C4,-3 6,0 6,3A6,6 0 0,1 -6,3C-6,0 -4,-3 0,-8Z", miqat:"M0,-7A7,7 0 1,1 0,7A7,7 0 1,1 0,-7Z M0,-3A3,3 0 1,0 0,3A3,3 0 1,0 0,-3Z"
+};
+function drawFeatures(){
+  const lines=DATA.features.filter(f=>f.coords.length>1), pts=DATA.features.filter(f=>f.coords.length===1);
+  const gl=d3.select("#gLines").selectAll("g.feat").data(lines,d=>d.id).join("g").attr("class","feat").attr("data-id",d=>d.id);
+  gl.each(function(f){
+    const d=f.kind==="arc"?arcPath(f.coords[0],f.coords[1]):d3.line()(f.coords.map(proj)); f._d=d;
+    const g=d3.select(this);
+    ["r-glow","r-mid","r-core"].forEach(c=>g.append("path").attr("class","r "+c+(f.dashed&&c==="r-core"?" r-dash":"")).attr("stroke",f.color).attr("d",d));
+    if(!f.dashed) g.append("path").attr("class","r r-flow").attr("d",d);
+    g.append("path").attr("d",d).attr("fill","none").attr("stroke","transparent").attr("stroke-width",14).style("vector-effect","non-scaling-stroke");
+  });
+  const gm=d3.select("#gMarks").selectAll("g.mk").data(pts,d=>d.id).join("g").attr("class","mk sc").attr("data-id",d=>d.id)
+    .attr("data-x",d=>proj(d.coords[0])[0]).attr("data-y",d=>proj(d.coords[0])[1]).attr("data-min",0);
+  gm.append("circle").attr("class","halo").attr("r",13).attr("fill",d=>d.color);
+  gm.append("path").attr("d",d=>SHAPES[d.kind]||SHAPES.node).attr("fill",d=>d.kind==="miqat"?"#F5F5F5":d.color).attr("fill-rule","evenodd").attr("stroke","#05080F").attr("stroke-width",1);
+  gm.append("text").attr("class","lbl").attr("x",-12).attr("y",4).attr("text-anchor","end").text(d=>d.name.split(" · ")[0]);
+  d3.selectAll("#gLines g.feat, #gMarks g.mk").on("click",(e,f)=>{e.stopPropagation();openCard(f)})
+    .on("mousemove",(e,f)=>{const t=$("#tip");t.hidden=false;t.textContent=f.name;const r=$("#stage").getBoundingClientRect();t.style.left=(e.clientX-r.left+14)+"px";t.style.top=(e.clientY-r.top+12)+"px"})
+    .on("mouseleave",()=>$("#tip").hidden=true);
+}
+function rescale(){
+  const k=S.k;
+  document.querySelectorAll("#world .sc").forEach(el=>{
+    el.setAttribute("transform",`translate(${el.dataset.x},${el.dataset.y}) scale(${1/k})`);
+    if(+el.dataset.min>0) el.style.display=k>=+el.dataset.min?"":"none";
+  });
+  declutter();
+}
+function applyFilter(){
+  d3.selectAll("#gLines g.feat, #gMarks g.mk").style("display",f=>visible(f)?null:"none").classed("dim",f=>!!S.grp&&!inGrp(f)).classed("hl",f=>inGrp(f));
+  const og=d3.select("#oldNames").selectAll("g.sc").data(DATA.oldnames.filter(o=>S.all?true:o.era===S.era),d=>d.era+d.name+d.lon).join(enter=>{
+    const g=enter.append("g").attr("class","sc").attr("data-min",0);
+    g.each(function(o){const p=proj([o.lon,o.lat]);this.dataset.x=p[0];this.dataset.y=p[1]});
+    g.append("text").attr("class","lbl-old").attr("text-anchor","middle").attr("y",-10).text(o=>o.name);
+    g.append("text").attr("class","lbl-old-src").attr("text-anchor","middle").attr("y",3).text(o=>o.src);
+    return g;});
+  rescale();
+  const n=DATA.features.filter(visible).length;
+  $("#eraCount")&&($("#eraCount").textContent=`${n} عنصراً ظاهراً على الخريطة`);
+  document.querySelectorAll(".layer").forEach(l=>{const k=l.dataset.k;l.querySelector(".lc").textContent=DATA.features.filter(f=>f.layer===k&&(S.all||(span(f)[0]<=S.era&&S.era<=span(f)[1]))).length});
+}
+
+let dcPending=false;
+function declutter(){if(dcPending)return;dcPending=true;requestAnimationFrame(()=>{dcPending=false;
+  const t=S.t,placed=[],items=[];
+  const vis=el=>el.style.display!=="none"&&!el.closest('[style*="display: none"]');
+  const add=(sel,pr,box)=>document.querySelectorAll(sel).forEach(g=>{const tx=g.querySelector("text");if(!tx)return;tx.classList.remove("dc");if(!vis(g))return;const x=t.x+t.k*+g.dataset.x,y=t.y+t.k*+g.dataset.y;const w=tx.textContent.length*6.6+8;items.push({tx:g.querySelectorAll("text"),pr,b:box(x,y,w)})});
+  add("#storyNames g.sc",-1,(x,y,w)=>[x-w*0.7,y-40,x+w*0.7,y+22]);
+  if(S.mode!=="mod")add("#oldNames g.sc",0,(x,y,w)=>[x-w*0.6,y-28,x+w*0.6,y+8]);
+  add("#gMarks g.mk",1,(x,y,w)=>[x-12-w,y-8,x-4,y+7]);
+  if(S.mode!=="old"){add("#modLabels g.sc:has(circle)",2,(x,y,w)=>[x-5-w,y-8,x+3,y+7]);add("#modLabels g.sc:not(:has(circle))",3,(x,y,w)=>[x-w/2,y+3,x+w/2,y+17]);}
+  items.sort((a,b)=>a.pr-b.pr);
+  items.forEach(it=>{const[a,b,c,d]=it.b;const hit=placed.some(p=>a<p[2]&&c>p[0]&&b<p[3]&&d>p[1]);if(hit)it.tx.forEach(x=>x.classList.add("dc"));else placed.push(it.b)});
+});}
+
+/* ---------------- eras ---------------- */
+function buildTimeline(){
+  $("#tl").innerHTML=DATA.eras.map(e=>`<li><button data-era="${e.id}" style="--c:${ERA_C[e.id]}" aria-pressed="false"><span class="t1">${esc(e.name)}</span><span class="t2">${esc(e.years)}</span></button></li>`).join("");
+  $("#tl").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){stopPlay();setEra(+b.dataset.era,true)}});
+}
+function eraBox(){
+  const e=DATA.eras[S.era];
+  if(S.all){$("#eraBox").innerHTML=`<div class="era-kicker">العرض الكامل</div><h2 class="era-name" style="color:#fff">كل الحقب معاً</h2><div class="era-years" style="color:var(--neon)">الألف 3 ق.م – اليوم</div><p class="era-text">كل طبقات الأطلس فوق بعضها. اختاري حقبة من الخط الزمني لعرض ما يخصها وحده، مع أسماء الأماكن كما وردت في مصادر تلك الحقبة.</p><div class="era-count" id="eraCount"></div>`;return}
+  $("#eraBox").innerHTML=`<div class="era-kicker">الحقبة ${e.id+1} من ${DATA.eras.length}</div><h2 class="era-name" style="color:${ERA_C[e.id]};text-shadow:0 0 18px ${ERA_C[e.id]}66">${esc(e.name)}</h2><div class="era-years" style="color:${ERA_C[e.id]}">${esc(e.years)}</div><p class="era-text">${esc(e.text)}</p><ul class="era-src">${e.src.map(s=>`<li>${esc(s)}</li>`).join("")}</ul><div class="era-count" id="eraCount"></div>`;
+}
+let ERA_FRAME={};
+function setEra(i,fx){
+  S.all=false;S.era=i;$("#allEras").setAttribute("aria-pressed","false");
+  document.querySelectorAll("#tl button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.era===i));
+  const cur=document.querySelector(`#tl button[data-era="${i}"]`);cur&&cur.scrollIntoView({block:"nearest",inline:"nearest",behavior:RM?"auto":"smooth"});
+  eraBox();applyFilter();
+  if(fx){warp(ERA_C[i]);hud(DATA.eras[i]);frame(ERA_FRAME[i]);}
+}
+function setAll(){S.all=true;$("#allEras").setAttribute("aria-pressed","true");document.querySelectorAll("#tl button").forEach(b=>b.setAttribute("aria-pressed","false"));eraBox();applyFilter();frame([[30,-12],[80,32]])}
+let playT=null;
+function stopPlay(){clearInterval(playT);playT=null;$("#play").setAttribute("aria-pressed","false");$("#play").textContent="▶ تشغيل"}
+function togglePlay(){if(playT){stopPlay();return}$("#play").setAttribute("aria-pressed","true");$("#play").textContent="❚❚ إيقاف";setEra(S.all?0:(S.era+1)%DATA.eras.length,true);playT=setInterval(()=>{setEra((S.era+1)%DATA.eras.length,true)},6500)}
+
+/* ---------------- warp + hud ---------------- */
+function warp(color){
+  if(RM)return;const c=$("#warp"),x=c.getContext("2d"),dpr=devicePixelRatio,w=c.width,h=c.height,cx=w/2,cy=h/2;
+  const N=180,st=Array.from({length:N},()=>({a:Math.random()*Math.PI*2,r:Math.random()*40*dpr,v:(6+Math.random()*16)*dpr,l:(20+Math.random()*90)*dpr}));
+  const T0=performance.now(),D=750;
+  (function f(t){const p=(t-T0)/D;x.clearRect(0,0,w,h);if(p>=1)return;
+    const a=Math.sin(Math.PI*p);x.fillStyle=`rgba(2,4,10,${.55*a})`;x.fillRect(0,0,w,h);
+    x.lineCap="round";
+    st.forEach((s,i)=>{s.r+=s.v*(1+p*4);const x0=cx+Math.cos(s.a)*s.r,y0=cy+Math.sin(s.a)*s.r,x1=cx+Math.cos(s.a)*(s.r+s.l*(1+p*3)),y1=cy+Math.sin(s.a)*(s.r+s.l*(1+p*3));
+      x.strokeStyle=i%3?color:"#ffffff";x.globalAlpha=a*(i%3?.75:.5);x.lineWidth=(i%3?1.6:1)*dpr;x.beginPath();x.moveTo(x0,y0);x.lineTo(x1,y1);x.stroke()});
+    x.globalAlpha=1;requestAnimationFrame(f)})(T0);
+}
+let hudT;
+function hud(e){const h=$("#hud");h.style.setProperty("--c",ERA_C[e.id]);h.querySelector(".y").textContent=e.years;h.querySelector(".n").textContent=e.name;h.classList.add("on");clearTimeout(hudT);hudT=setTimeout(()=>h.classList.remove("on"),1700)}
+
+/* ---------------- base map mode + swipe ---------------- */
+function setMode(m){
+  S.mode=m;document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===m));
+  $("#gOld").style.display=m==="mod"?"none":"";$("#gMod").style.display=m==="old"?"none":"";
+  $("#gMod").setAttribute("clip-path",m==="cmp"?"url(#clipMod)":null);if(m!=="cmp")$("#gMod").removeAttribute("clip-path");
+  $("#swipe").hidden=m!=="cmp";placeSwipe();declutter();
+}
+function placeSwipe(){
+  if(S.swipeX==null)return;$("#swipe").style.left=S.swipeX+"px";
+  const wx=(S.swipeX-S.t.x)/S.t.k;d3.select("#clipRect").attr("x",-1e5).attr("width",1e5+wx);
+}
+
+/* ---------------- card ---------------- */
+function openCard(f,keep){
+  if(f.town){S.grp=f.id;applyFilter()}else if(S.grp&&!keep&&!inGrp(f)){S.grp=null;applyFilter()}
+  const L=LAYERS.find(l=>l.k===f.layer);
+  $("#cardLayer").innerHTML=`<span class="dot" style="color:${L.c};display:inline-block;vertical-align:middle;margin-inline-end:6px"></span>${esc(L.n)} · ${f.eras.length>1?"الحقب "+(span(f)[0]+1)+"–"+(span(f)[1]+1):"الحقبة "+(f.eras[0]+1)}`;
+  $("#cardBody").innerHTML=(f.html||`<p>${esc(f.name)}</p>`)+((f.layer==="hajj"||f.layer==="miqat")?`<p class="card-credit">التوثيق: عمل لجنة تقنية المعلومات · ثرياء محمد علي الناعبية · مسارات الحج والعمرة بالتشارك مع سارة ناصر الجعفرية</p>`:"");
+  $("#cardBody").querySelectorAll("a").forEach(a=>{a.target="_blank";a.rel="noopener"});
+  $("#card").hidden=false;$("#card").scrollTop=0;
+  if(f.town){const fs=DATA.features.filter(inGrp),lo=fs.flatMap(x=>x.coords.map(c=>c[0])),la=fs.flatMap(x=>x.coords.map(c=>c[1]));frame([[Math.min(...lo)-1,Math.min(...la)-1],[Math.max(...lo)+1,Math.max(...la)+1]])}
+  d3.selectAll("#gMarks g.mk .halo").attr("r",13);d3.select(`#gMarks g.mk[data-id="${f.id}"] .halo`).attr("r",20);
+}
+function focusFeature(f){
+  if(!S.all&&!(span(f)[0]<=S.era&&S.era<=span(f)[1]))setEra(span(f)[0],true);
+  if(!S.on.has(f.layer)){S.on.add(f.layer);document.querySelector(`.layer[data-k="${f.layer}"] input`).checked=true;applyFilter()}
+  openCard(f);
+  const lo=f.coords.map(c=>c[0]),la=f.coords.map(c=>c[1]);
+  const pad=f.coords.length===1?2.5:1;frame([[Math.min(...lo)-pad,Math.min(...la)-pad],[Math.max(...lo)+pad,Math.max(...la)+pad]]);
+}
+
+/* ---------------- layers ---------------- */
+function buildLayers(){
+  $("#layers").innerHTML=LAYERS.map(l=>`<label class="layer" data-k="${l.k}"><input type="checkbox" id="lay-${l.k}" checked><span class="sw" style="color:${l.c}"></span><span class="ln">${esc(l.n)}</span><span class="lc"></span></label>`).join("");
+  $("#layers").addEventListener("change",e=>{const k=e.target.closest(".layer").dataset.k;e.target.checked?S.on.add(k):S.on.delete(k);applyFilter()});
+}
+
+/* ---------------- library ---------------- */
+function buildSources(){
+  const src=DATA.sources,v=src.filter(s=>s.status==="verified").length;
+  const layersSet=[...new Set(src.flatMap(s=>s.layer.split("، ")))];
+  $("#v-sources").innerHTML=`<div class="wrap"><h2>مكتبة المصادر</h2><p class="lead">كل معلومة في الأطلس تعود إلى واحد من هذه المصادر. «موثّق» يعني أن النص قُرئ في الطبعة المذكورة ونُقل رقم الصفحة. «مطلوب» يعني أن المعلومة معلّمة في الأطلس بعبارة «يُستكمل» حتى يصل المختص إلى الصفحة.</p>
+  <div class="stats"><div class="stat"><b>${src.length}</b><span>مصدراً</span></div><div class="stat"><b>${v}</b><span>موثّق بالصفحة</span></div><div class="stat"><b>${src.length-v}</b><span>مطلوب للمختص</span></div><div class="stat"><b>${DATA.features.length}</b><span>عنصراً على الخريطة</span></div><div class="stat"><b>${DATA.eras.length}</b><span>حقب</span></div></div>
+  <div class="filters" id="sf"><button class="chip" data-f="all" aria-pressed="true">الكل</button><button class="chip" data-f="verified" aria-pressed="false">موثّق</button><button class="chip" data-f="needed" aria-pressed="false">مطلوب</button>${layersSet.map(l=>`<button class="chip" data-l="${esc(l)}" aria-pressed="false">${esc(l)}</button>`).join("")}</div>
+  <div class="tbl"><table><thead><tr><th>المصدر</th><th>الطبعة</th><th>المواضع المستعملة</th><th>الطبقة</th><th>الحالة</th><th>رابط</th></tr></thead><tbody id="sb"></tbody></table></div>
+  ${DATA.needed?`<h2 style="margin-top:28px" id="needed">المصادر المطلوبة لإكمال المسارات</h2><p class="lead">كل مصدر هنا يسدّ فجوة معلّمة في الأطلس بعبارة «يُستكمل» أو «ما زال مطلوباً». ${DATA.needed.reduce((n,g)=>n+g.items.length,0)} مصدراً في ${DATA.needed.length} مسارات.</p>
+  ${DATA.needed.map(g=>`<h3 class="need-grp">${esc(g.route)} <span class="cnt" style="margin:0">· ${g.items.length}</span></h3><div class="tbl"><table class="need-tbl"><thead><tr><th>المصدر المطلوب</th><th>ما يكمله في الأطلس</th><th>أين يوجد</th></tr></thead><tbody>${g.items.map(i=>`<tr><td>${esc(i.what)}</td><td>${esc(i.why)}</td><td>${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.where)}</a>`:esc(i.where)}</td></tr>`).join("")}</tbody></table></div>`).join("")}`:""}</div>`;
+  let F={st:"all",l:null};
+  const draw=()=>{$("#sb").innerHTML=src.filter(s=>(F.st==="all"||s.status===F.st)&&(!F.l||s.layer.includes(F.l))).map(s=>`<tr><td>${esc(s.title)}</td><td>${esc(s.edition)}</td><td>${esc(s.used)}</td><td>${esc(s.layer)}</td><td><span class="st ${s.status==="verified"?"v":"n"}">${s.status==="verified"?"موثّق":"مطلوب"}</span></td><td>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">افتح</a>`:"—"}</td></tr>`).join("")};
+  $("#sf").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+    if(b.dataset.f){F.st=b.dataset.f;F.l=null}else{F.l=F.l===b.dataset.l?null:b.dataset.l}
+    $("#sf").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.f?x.dataset.f===F.st&&!F.l||(x.dataset.f===F.st&&F.st!=="all"):x.dataset.l===F.l));draw()});
+  draw();
+}
+
+/* ---------------- evidence matrix ---------------- */
+const LV={high:"ثقة مرتفعة",medium:"ثقة متوسطة",low:"ثقة منخفضة",route:"مسار: أدلته في محطاته",open:"مرجع جغرافي",gap:"فجوة: لا مصدر يصف الطريق"};
+function buildEvidence(){
+  const C=DATA.claims, T=DATA.tiers;
+  const cnt=k=>C.filter(c=>c.level===k).length;
+  const ind=C.filter(c=>c.indep).length, mm=C.filter(c=>c.mismatch), np=C.filter(c=>c.nopage);
+  const tierCount={};C.forEach(c=>c.ev.forEach(e=>tierCount[e.tier]=(tierCount[e.tier]||0)+1));
+  const layers=[...new Set(C.map(c=>c.layerAr))];
+  $("#v-evidence").innerHTML=`<div class="wrap"><h2>مصفوفة الأدلة</h2>
+  <p class="lead">كل معلومة على الخريطة لها هنا رقم ثابت، ومعه مصدرها وصفحتها والمقتطف، وهل لها مصدر ثانٍ مستقل، ودرجة قوة الدليل من A إلى G. والمصفوفة تقيّم الثقة بقاعدة واحدة: مصدران مستقلان قويان مع رقم صفحة يعطيان ثقة مرتفعة، ومصدر قوي واحد يعطي ثقة متوسطة، والصحافة أو الرواية وحدها تعطي ثقة منخفضة.</p>
+  <div class="stats"><div class="stat"><b>${C.length}</b><span>ادعاءً على الخريطة</span></div><div class="stat"><b>${cnt("high")}</b><span>ثقة مرتفعة</span></div><div class="stat"><b>${cnt("medium")}</b><span>ثقة متوسطة</span></div><div class="stat"><b>${cnt("low")}</b><span>ثقة منخفضة</span></div><div class="stat"><b>${ind}</b><span>لها مصدر ثانٍ مستقل</span></div><div class="stat"><b>${mm.length}</b><span>تحتاج مراجعة</span></div></div>
+  <h3 style="margin:6px 0 4px;font-size:15px">هرم الأدلة</h3>
+  <div class="pyr">${T.map(t=>`<div><span class="tierchip t${t.t}">${t.t}</span><span>${esc(t.label)}</span><span class="cnt" style="margin:0">${tierCount[t.t]||0} دليلاً</span></div>`).join("")}</div>
+  <div class="filters" id="ef">
+    <button class="chip" data-k="lv" data-v="" aria-pressed="true">كل الدرجات</button>
+    ${["high","medium","low","gap","route"].map(k=>`<button class="chip" data-k="lv" data-v="${k}" aria-pressed="false">${LV[k]}</button>`).join("")}
+    <button class="chip" data-k="mm" data-v="1" aria-pressed="false">تحتاج مراجعة</button>
+  </div>
+  <div class="filters" id="el"><button class="chip" data-v="" aria-pressed="true">كل الطبقات</button>${layers.map(l=>`<button class="chip" data-v="${esc(l)}" aria-pressed="false">${esc(l)}</button>`).join("")}</div>
+  <input id="eq" type="search" placeholder="ابحث في الادعاءات والمصادر…" aria-label="بحث في المصفوفة" style="width:100%;max-width:420px;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-size:13px;margin-bottom:6px">
+  <div class="cnt" id="ecount"></div>
+  <div class="tbl"><table class="mx"><thead><tr><th>المعرّف</th><th>الادعاء</th><th>المصادر والصفحات</th><th>مصدر ثانٍ مستقل</th><th>أقوى دليل</th><th>درجة الثقة</th><th></th></tr></thead><tbody id="eb"></tbody></table></div>
+  <div class="cols">
+   <div class="col"><h3>ملحق الفجوات: ما يحتاج مراجعة</h3><p>بطاقات مكتوب فيها «مؤكد» لكن المصفوفة تعطيها ثقة أقل، لأن الدليل مصدر واحد أو صحافة فقط. تبقى كما هي حتى يصل المصدر الثاني، أو تُخفض درجتها في البطاقة.</p><ul class="qa">${mm.map(c=>`<li>${c.id} · ${esc(c.title)}: البطاقة «${esc(c.conf)}»، والمصفوفة «${LV[c.level]}»</li>`).join("")}</ul></div>
+   <div class="col"><h3>أدلة بلا رقم صفحة</h3><p>ادعاءات مصادرها مسمّاة لكن من غير صفحة. هذه أول ما يُرسل إلى المختص.</p><ul class="qa">${np.map(c=>`<li>${c.id} · ${esc(c.title)}</li>`).join("")}</ul></div>
+   <div class="col"><h3>سجل البحث</h3><ul class="qa">${DATA.searchlog.map(s=>`<li><b>${esc(s.where)}:</b> ${esc(s.what)}. <span style="color:var(--muted)">${esc(s.result)}</span></li>`).join("")}</ul></div>
+  </div></div>`;
+  const F={lv:"",mm:false,layer:"",q:""};
+  const norm=s=>s.replace(/[ً-ْـ]/g,"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي");
+  const draw=()=>{
+    const q=norm(F.q.trim());
+    const rows=C.filter(c=>(!F.lv||c.level===F.lv)&&(!F.mm||c.mismatch)&&(!F.layer||c.layerAr===F.layer)&&(!q||norm(c.title+" "+c.claim+" "+c.ev.map(e=>e.src+" "+e.ex).join(" ")).includes(q)));
+    $("#ecount").textContent=`${rows.length} من ${C.length} ادعاءً`;
+    $("#eb").innerHTML=rows.map(c=>`<tr><td>${c.id}</td>
+      <td><div class="ttl">${esc(c.title)}</div><div class="clm">${esc(c.claim)}</div><div class="cnt" style="margin:2px 0 0">${esc(c.layerAr)} · ${esc(DATA.eras[c.eras[0]].name)}${c.eras[1]!==c.eras[0]?" – "+esc(DATA.eras[c.eras[1]].name):""}</div></td>
+      <td>${c.ev.length?`<ul class="ev-list">${c.ev.map(e=>`<li><span class="tierchip t${e.tier}" style="width:20px;height:20px;font-size:11px;margin-inline-end:6px">${e.tier}</span><span class="s">${esc(e.src)}</span>${e.page!=="—"&&!e.page.split("، ").every(x=>e.src.includes(x))?` <span class="pg">· ${esc(e.page)}</span>`:""}${e.ex?`<details class="ex"><summary>المقتطف</summary><div>${esc(e.ex)}</div></details>`:""}</li>`).join("")}</ul>`:`<span class="cnt">${c.route?"أدلة هذا المسار في بطاقات محطاته":"—"}</span>`}</td>
+      <td>${c.ev.length?(c.indep?'<span class="lv lv-high">✔ نعم</span>':'<span class="lv lv-low">✗ لا</span>'):"—"}</td>
+      <td><span class="tierchip ${c.best==="—"?"tx":"t"+c.best}">${c.best}</span></td>
+      <td><span class="lv lv-${c.level}">${LV[c.level]}</span><div class="cnt" style="margin:4px 0 0">في البطاقة: ${esc(c.conf)}</div>${c.mismatch?'<div class="flag">⚑ تحتاج مراجعة</div>':""}</td>
+      <td><button class="go-map" data-fid="${c.fid}">على الخريطة</button></td></tr>`).join("");
+  };
+  $("#ef").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.k==="mm"){F.mm=!F.mm;b.setAttribute("aria-pressed",F.mm)}else{F.lv=b.dataset.v;$("#ef").querySelectorAll('[data-k="lv"]').forEach(x=>x.setAttribute("aria-pressed",x===b))}draw()});
+  $("#el").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;F.layer=b.dataset.v;$("#el").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()});
+  $("#eq").addEventListener("input",e=>{F.q=e.target.value;draw()});
+  $("#eb").addEventListener("click",e=>{const b=e.target.closest(".go-map");if(!b)return;const f=DATA.features.find(x=>x.id===b.dataset.fid);showView("map");focusFeature(f)});
+  draw();
+}
+
+/* ---------------- story mode: «خريطة تحكي تاريخاً» ---------------- */
+const ST={on:false,i:0,raf:null,t0:0,play:null,voy:[]};
+const PL=()=>Object.fromEntries(DATA.places.map(p=>[p.id,p]));
+function buildStoryView(){
+  const E=DATA.eras,P=DATA.places;
+  $("#v-story").innerHTML=`<div class="sv"><h2>خريطة تحكي تاريخاً</h2>
+  <p class="lead">عرض يقدّمه الباحث على الخريطة نفسها: في كل فصل تتحرك الكاميرا إلى مكان الحدث، ويظهر اسم الموقع كما كتبه مصدر تلك الحقبة ثم اسمه اليوم، وتبحر السفن وتسير القوافل على الطرق الموثّقة. التنقل بالأسهم، والمسافة للتشغيل التلقائي.</p>
+  <button class="big-cta" id="storyStart">ابدأ العرض</button>
+  <ol class="chapters">${DATA.story.map((c,i)=>`<li><button data-i="${i}"><span class="n">الفصل ${i+1} · ${esc(E[c.era].name)}</span><span class="t">${esc(c.title)}</span><span class="y">${esc(E[c.era].years)}</span></button></li>`).join("")}</ol>
+  <h2 style="font-size:22px">سجل أسماء المواقع</h2>
+  <p class="lead">كيف تغيّر اسم كل موقع عبر العصور، وكل اسم بمصدره. الأسماء الذهبية من نصوص تمت قراءتها، والمعلّمة بـ«مطابقة» تعريفات من علم الآثار والدراسات الحديثة.</p>
+  <div class="tbl"><table><thead><tr><th>الموقع اليوم</th><th>أسماؤه عبر العصور</th><th>المصادر</th></tr></thead><tbody>${P.map(p=>`<tr><td><b>${esc(p.today)}</b></td><td><div class="namechain">${p.names.map(n=>n.conf==="t"?`<span class="ar">وُصفت بـ«${esc(n.name)}» (${esc(E[n.era].name)})</span>`:`<span class="nm" title="${esc(E[n.era].name)}">${esc(n.name)}</span><span class="ar">${esc(E[n.era].name)}${n.conf==="a"?" · مطابقة":n.conf==="alt"?" · اسم آخر":""}</span><span class="ar">←</span>`).join("")}<span class="td">${esc(p.today)}</span></div></td><td style="font-size:12px;color:var(--muted);line-height:1.8">${p.names.map(n=>esc(n.src)).join("<br>")}</td></tr>`).join("")}</tbody></table></div>
+  <h2 style="font-size:22px;margin-top:24px">الخرائط الموثّقة</h2>
+  <p class="lead">خرائط تاريخية أصلية في مكتبة قطر الرقمية ومكتبة قطر الوطنية، تخدم حقب الأطلس. لتركيبها فوق الخريطة تلزم صورة كل خريطة بدقة عالية، وهي متاحة للتنزيل المجاني من صفحاتها. خريطتان منها حدودهما الجغرافية مذكورة في السجل، فتُركَّبان مباشرة متى وصلت الصورة.</p>
+  <div class="mapcards">${DATA.maps.map(m=>`<article class="mapcard"><h3>${esc(m.title)}</h3><div class="o">${esc(m.orig)}</div><dl><dt>التاريخ</dt><dd>${esc(m.date)}</dd><dt>الصانع</dt><dd>${esc(m.by)}</dd><dt>المرجع</dt><dd>${esc(m.ref)}</dd><dt>تخدم</dt><dd>${esc(m.use)}</dd><dt>الحقبة</dt><dd>${esc(E[m.era].name)}</dd></dl>${m.overlay?`<span class="st v">✔ مركّبة على الأطلس</span><p style="font-size:12px;color:var(--muted);line-height:1.8;margin:6px 0 0">${esc(m.overlay.method)}</p><button class="chip" style="margin-top:6px" data-ov="${m.overlay.key}">اعرضها على الخريطة</button>`:`<span class="st n">بانتظار صورة الخريطة</span>`}<div style="margin-top:8px"><a href="${esc(m.url)}" target="_blank" rel="noopener">افتح الخريطة الأصلية</a></div></article>`).join("")}</div></div>`;
+  $("#storyStart").onclick=()=>storyStart(0);
+  $("#v-story").addEventListener("click",e=>{const b=e.target.closest("[data-ov]");if(!b)return;showView("map");setOverlay(b.dataset.ov,true,.85);const o=DATA.overlays.find(x=>x.key===b.dataset.ov);const[a,c,d,f]=o.bounds;frame([[a,c],[d,f]])});
+  $("#v-story .chapters").addEventListener("click",e=>{const b=e.target.closest("button");if(b)storyStart(+b.dataset.i)});
+}
+function storyStart(i){
+  ST.on=true;document.body.classList.add("presenting");showView("map");$("#card").hidden=true;
+  S.on=new Set(LAYERS.map(l=>l.k));document.querySelectorAll(".layer input").forEach(x=>x.checked=true);
+  if(S.mode==="old")setMode("cmp");
+  storyGo(i);
+}
+function storyExit(){d3.selectAll("#gLines,#gMarks").style("opacity",null);
+  ST.on=false;document.body.classList.remove("presenting");$("#storybar").hidden=true;storyClear();if(ST.play){clearInterval(ST.play);ST.play=null}
+  applyFilter();
+}
+function storyClear(){cancelAnimationFrame(ST.raf);if(ST.ov){setOverlay(ST.ov,false);ST.ov=null}d3.select("#gVoy").selectAll("*").remove();d3.select("#storyNames").selectAll("*").remove();ST.voy=[]}
+function storyGo(i){
+  const N=DATA.story.length;if(i<0||i>=N){if(i>=N&&ST.play){storyPlay()}return}
+  ST.i=i;const c=DATA.story[i],E=DATA.eras[c.era],pl=PL();
+  setEra(c.era,true);frame(c.frame,1400);storyClear();
+  if(c.overlay){ST.ov=c.overlay;setOverlay(c.overlay,true,.88)}
+  d3.selectAll("#gLines,#gMarks").style("opacity",c.overlay?.3:null);
+  // names
+  const g=d3.select("#storyNames");
+  c.names.forEach(id=>{const p=pl[id];if(!p)return;const pt=proj([p.lon,p.lat]);
+    const upto=p.names.filter(n=>n.era<=c.era), main=upto.filter(n=>n.conf==="v"||n.conf==="a");
+    const today=c.era===DATA.eras.length-1;
+    const cur=today?{name:p.today.replace(/ \(.*\)$/,"")}:(main.length?main[main.length-1]:p.names[0]);
+    const prev=[...new Set((today?main:main.slice(0,-1)).map(n=>n.name).filter(n=>n!==cur.name))];
+    const alt=today?[]:upto.filter(n=>n.conf==="alt"&&n.era===c.era).map(n=>n.name);
+    const ttl=today?[]:upto.filter(n=>n.conf==="t"&&n.era===c.era).map(n=>"«"+n.name+"»");
+    const gg=g.append("g").attr("class","sc").attr("data-x",pt[0]).attr("data-y",pt[1]).attr("data-min",0);
+    gg.append("circle").attr("class","st-pin").attr("r",4);
+    gg.append("text").attr("class","st-old").attr("text-anchor","middle").attr("y",-12).text(cur.name);
+    if(prev.length)gg.append("text").attr("class","st-prev").attr("text-anchor","middle").attr("y",-36).text(prev.join(" · "));
+    let yy=20;
+    if(alt.length||ttl.length){gg.append("text").attr("class","st-now").attr("text-anchor","middle").attr("y",yy).style("fill","#E9C98A").text([...alt.map(a=>"ويُسمّى: "+a),...ttl].join(" · "));yy+=16}
+    if(!today&&cur.name!==p.today)gg.append("text").attr("class","st-now").attr("text-anchor","middle").attr("y",yy).text("اليوم: "+p.today);
+    setTimeout(()=>gg.classed("st-show",true),RM?0:1500);
+  });
+  // voyages
+  const vg=d3.select("#gVoy");
+  c.voyages.forEach((v,k)=>{const f=DATA.features.find(x=>x.id===v.fid);if(!f||!f._d)return;
+    const path=vg.append("path").attr("d",f._d).attr("fill","none").attr("stroke","none").node();
+    const L=path.getTotalLength();const gl=vg.append("g").attr("class","voy");
+    const col=f.color;
+    gl.append("circle").attr("r",11).attr("fill",col).attr("opacity",.28);
+    if(v.kind==="ship"){gl.append("path").attr("d","M-7,2H7L4,6H-4Z").attr("fill","#fff");gl.append("path").attr("d","M0,-9V2L7,0Z").attr("fill",col).attr("stroke","#fff").attr("stroke-width",.8)}
+    else if(v.kind==="steam"){gl.append("path").attr("d","M-8,1H8L5,6H-6Z").attr("fill","#fff");gl.append("rect").attr("x",-5).attr("y",-4).attr("width",9).attr("height",5).attr("fill",col);gl.append("rect").attr("x",-1).attr("y",-9).attr("width",3).attr("height",5).attr("fill","#fff")}
+    else if(v.kind==="car"){gl.append("rect").attr("x",-6).attr("y",-3).attr("width",12).attr("height",6).attr("rx",2).attr("fill","#fff");gl.append("circle").attr("r",2).attr("cx",-3).attr("cy",4).attr("fill",col);gl.append("circle").attr("r",2).attr("cx",3).attr("cy",4).attr("fill",col)}
+    else{gl.append("circle").attr("r",4.5).attr("fill","#fff");gl.append("circle").attr("r",2.2).attr("fill",col)}
+    ST.voy.push({path,L,gl:gl.node(),dur:(v.kind==="caravan"?9000:7000)+k*700,off:k*0.17});
+  });
+  const t0=performance.now();
+  const tick=t=>{ST.voy.forEach(v=>{const p=((t-t0)/v.dur+v.off)%1;const pt=v.path.getPointAtLength(p*v.L);v.gl.setAttribute("transform",`translate(${pt.x},${pt.y}) scale(${1/S.k})`)});ST.raf=requestAnimationFrame(tick)};
+  if(ST.voy.length){if(RM){ST.voy.forEach(v=>{const pt=v.path.getPointAtLength(v.L*.5);v.gl.setAttribute("transform",`translate(${pt.x},${pt.y}) scale(${1/S.k})`)})}else ST.raf=requestAnimationFrame(tick)}
+  rescale();
+  // bar
+  const b=$("#storybar");b.hidden=false;
+  b.innerHTML=`<div style="min-width:0"><div class="k">الفصل ${i+1} من ${N} · ${esc(E.name)} · ${esc(E.years)}</div><h2 style="color:${E.color};text-shadow:0 0 18px ${E.color}55">${esc(c.title)}</h2><p>${esc(c.text)}</p><div class="srcs">${c.src.map(s=>`<span>${esc(s)}</span>`).join("")}</div></div>
+   <div class="ctl"><button class="nx" id="sNext">${i<N-1?"التالي ←":"النهاية"}</button><button id="sPrev" ${i?"":"disabled"}>→ السابق</button><button id="sPlay">${ST.play?"❚❚ إيقاف":"▶ تلقائي"}</button><button id="sExit">إنهاء العرض</button></div>
+   <div class="dots">${DATA.story.map((_,j)=>`<button data-j="${j}" aria-label="الفصل ${j+1}" ${j===i?'aria-current="true"':""}></button>`).join("")}</div>`;
+  $("#sNext").onclick=()=>i<N-1?storyGo(i+1):storyExit();$("#sPrev").onclick=()=>storyGo(i-1);$("#sExit").onclick=storyExit;$("#sPlay").onclick=storyPlay;
+  b.querySelector(".dots").onclick=e=>{const d=e.target.closest("button");if(d)storyGo(+d.dataset.j)};
+}
+function storyPlay(){if(ST.play){clearInterval(ST.play);ST.play=null}else{ST.play=setInterval(()=>{if(ST.i<DATA.story.length-1)storyGo(ST.i+1);else storyPlay()},12000)}const b=$("#sPlay");if(b)b.textContent=ST.play?"❚❚ إيقاف":"▶ تلقائي"}
+
+/* ---------------- historical map overlays ---------------- */
+function buildHist(){
+  $("#hist").innerHTML=DATA.overlays.map(o=>`<div><label class="layer"><input type="checkbox" id="ov-${o.key}" data-ov="${o.key}"><span class="sw" style="color:#E9C98A"></span><span class="ln">${esc(o.title)}<br><span class="lc">${esc(o.date)} · ${esc(o.ref)}</span></span></label><input type="range" min="0.2" max="1" step="0.05" value="0.85" id="op-${o.key}" data-op="${o.key}" aria-label="شفافية ${esc(o.title)}" style="width:100%;accent-color:#E9C98A" hidden></div>`).join("");
+  $("#hist").addEventListener("change",e=>{const k=e.target.dataset.ov;if(k)setOverlay(k,e.target.checked,+$("#op-"+k).value)});
+  $("#hist").addEventListener("input",e=>{const k=e.target.dataset.op;if(k)d3.select(`#img-${k}`).attr("opacity",e.target.value)});
+}
+function setOverlay(k,on,op=.85){
+  const o=DATA.overlays.find(x=>x.key===k);if(!o)return;
+  const cb=$("#ov-"+k),rg=$("#op-"+k);if(cb)cb.checked=on;if(rg){rg.hidden=!on;rg.value=op}
+  d3.select(`#img-${k}`).remove();
+  if(!on)return;
+  const[a,b,c,d]=o.bounds,p0=proj([a,d]),p1=proj([c,b]);
+  d3.select("#gHist").append("image").attr("id",`img-${k}`).attr("href",o.file).attr("x",p0[0]).attr("y",p0[1]).attr("width",p1[0]-p0[0]).attr("height",p1[1]-p0[1]).attr("preserveAspectRatio","none").attr("opacity",op).style("pointer-events","none");
+}
+function buildAbout(){
+  $("#v-about").innerHTML=`<div class="wrap"><h2>عن الأطلس</h2><p class="lead">أطلس رقمي لسلطنة عُمان عبر أربع عشرة حقبة، من مجان في الألف الثالث قبل الميلاد إلى عُمان الحديثة. يجمع طرق الحج والعمرة وطرق التجار وتحولات الخريطة وأسماء الأماكن كما وردت في مصادر كل حقبة، وكل خط وعلامة عليه يفتح بطاقة فيها النص المنقول ورقم الصفحة.</p>
+  <div class="cols">
+   <div class="col"><h3>المنهج</h3><ul><li>يُبدأ بالمؤرخ الأجنبي، ثم يُقارن بمصدر عربي في الموضع نفسه.</li><li>تنقل كل بطاقة نص المصدر وطبعته وصفحته، ثم نتيجة المقارنة.</li><li>ما لم نصل إلى صفحته يبقى معلّماً «يُستكمل» ويذهب إلى قائمة المختص، ولا يُعرض حقيقةً.</li></ul></div>
+   <div class="col"><h3>درجات الثقة</h3><p>مؤكد: مصدران مستقلان متفقان، أو نص صريح. مرجّح: مصدر واحد قوي أو مصدران مع اختلاف في التفاصيل. يُستكمل: معلومة تنتظر الصفحة.</p><div class="conf"><span class="st v">✔ تم التحقق من النص</span><span class="st n">⧗ يُستكمل من المصدر</span></div></div>
+   <div class="col"><h3>كيف تقرئين الخريطة</h3><ul><li>الخط المتصل المتوهج: مسار موثّق المحطات، والنقاط البيضاء المتحركة تدل على اتجاه السير.</li><li>الخط المتقطع: مقطع ناقص التوثيق.</li><li>القوس: رحلة تُعرف بدايتها ونهايتها فقط.</li><li>الأسماء الذهبية بخط النسخ هي أسماء الحقبة كما في مصادرها، والأسماء البنفسجية هي أسماء اليوم.</li></ul></div>
+   <div class="col"><h3>أضيفوا إلى الأطلس</h3><p>رحلة حج يرويها كبار السن، أو وثيقة عائلية، أو صفحة من مخطوط: أرسلوها إلى لجنة تقنية المعلومات في الجمعية التاريخية العُمانية، وتُراجَع ثم تُضاف إلى الطبقة المناسبة باسم صاحبها.</p></div>
+  </div>
+  <p class="lead" style="font-size:13px;color:var(--muted)">حدود سلطنة عُمان الحديثة ومحافظاتها من Natural Earth، وخطوط الدول القديمة هي الحدود الحديثة نفسها بلون الرق، لأن الحدود القديمة لا تُرسم بلا مصدر. مواقع المدن الأثرية والمواقيت تقريبية. ملف Google Earth المرافق يعرض الطبقات نفسها ثلاثية الأبعاد.</p><div class="about-brand"><span class="ohs-chip"><img src="files/ohs_logo.png" alt="شعار الجمعية التاريخية العُمانية"></span><div><p class="lead" style="margin:0;color:#F6F1E8">مشروع الجمعية التاريخية العُمانية لعام 2026</p><p class="lead" style="margin:8px 0 0;color:#F0912F;font-weight:600">التوثيق</p><p class="lead" style="margin:2px 0 0;color:var(--muted)">عمل لجنة تقنية المعلومات<br>ثرياء محمد علي الناعبية<br>مسارات الحج والعمرة بالتشارك مع سارة ناصر الجعفرية</p></div></div></div>`;
+}
+
+/* ---------------- UI ---------------- */
+function showView(v){
+  if(v!=="map"&&typeof ST!=="undefined"&&ST.on)storyExit();
+  document.querySelectorAll("nav.tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.view===v));
+  $("#v-story").hidden=v!=="story";$("#v-sources").hidden=v!=="sources";$("#v-evidence").hidden=v!=="evidence";document.querySelector("footer").hidden=v!=="map";$("#v-about").hidden=v!=="about";
+  if(location.hash.slice(1)!==v){try{history.replaceState(null,"","#"+v)}catch(e){location.hash=v}}
+}
+function bindUI(){
+  document.querySelectorAll("nav.tabs button").forEach(b=>b.onclick=()=>showView(b.dataset.view));
+  addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(["map","story","evidence","sources","about"].includes(h))showView(h)});
+  const h=location.hash.slice(1);if(["story","evidence","sources","about"].includes(h))showView(h);
+  document.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
+  $("#allEras").onclick=()=>{stopPlay();S.all?setEra(S.era,true):setAll()};
+  $("#play").onclick=togglePlay;
+  const closeCard=()=>{$("#card").hidden=true;if(S.grp){S.grp=null;applyFilter()}};
+  $("#cardX").onclick=closeCard;
+  svg.on("click",closeCard);
+  $("#cardBody").addEventListener("click",e=>{const b=e.target.closest(".go-f");if(!b)return;e.preventDefault();const f=DATA.features.find(x=>x.id===b.dataset.fid);if(!f)return;if(S.grp&&inGrp(f)){openCard(f,true);const lo=f.coords.map(c=>c[0]),la=f.coords.map(c=>c[1]);frame([[Math.min(...lo)-1,Math.min(...la)-1],[Math.max(...lo)+1,Math.max(...la)+1]])}else focusFeature(f)});
+  $("#sideToggle").onclick=()=>{const o=$("#side").classList.toggle("open");$("#sideToggle").setAttribute("aria-expanded",o);$("#sideToggle").textContent=o?"إخفاء اللوحة":"الحقبة والطبقات"};
+  // swipe
+  const knob=$("#knob");let drag=false;
+  knob.addEventListener("pointerdown",e=>{drag=true;knob.setPointerCapture(e.pointerId);e.stopPropagation()});
+  knob.addEventListener("pointermove",e=>{if(!drag)return;const r=$("#stage").getBoundingClientRect();S.swipeX=Math.max(20,Math.min(W-20,e.clientX-r.left));placeSwipe()});
+  knob.addEventListener("pointerup",()=>drag=false);
+  knob.tabIndex=0;knob.setAttribute("role","slider");knob.setAttribute("aria-label","فاصل المقارنة بين الخريطة القديمة والحديثة");
+  knob.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"){S.swipeX=Math.max(20,S.swipeX-30);placeSwipe()}if(e.key==="ArrowRight"){S.swipeX=Math.min(W-20,S.swipeX+30);placeSwipe()}});
+  // search
+  const q=$("#q"),res=$("#qres");
+  const norm=s=>s.replace(/[ً-ْـ]/g,"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي");
+  q.addEventListener("input",()=>{const v=norm(q.value.trim());if(v.length<2){res.hidden=true;return}
+    const hits=DATA.features.filter(f=>norm(f.name).includes(v)||norm((f.html||"").replace(/<[^>]+>/g," ")).includes(v)).slice(0,10);
+    res.innerHTML=hits.length?hits.map(f=>`<li><button data-id="${f.id}"><span class="dot" style="color:${f.color}"></span>${esc(f.name)}<small style="margin-inline-start:auto;color:var(--muted)">${esc(DATA.eras[span(f)[0]].name)}</small></button></li>`).join(""):`<li style="padding:8px;font-size:13px;color:var(--muted)">لا نتائج. جرّبي اسماً آخر أو حقبة.</li>`;res.hidden=false});
+  res.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const f=DATA.features.find(x=>x.id===b.dataset.id);res.hidden=true;q.value="";showView("map");focusFeature(f)});
+  document.addEventListener("click",e=>{if(!e.target.closest(".search"))res.hidden=true});
+  document.addEventListener("keydown",e=>{if(e.target.matches("input"))return;if(!$("#intro").hidden)return;
+    if(ST.on){if(e.key==="ArrowLeft"){storyGo(ST.i+1);e.preventDefault()}else if(e.key==="ArrowRight"){storyGo(ST.i-1);e.preventDefault()}else if(e.key==="Escape")storyExit();else if(e.key===" "){storyPlay();e.preventDefault()}return}
+    if(e.key==="ArrowLeft"&&!S.all){stopPlay();setEra(Math.min(DATA.eras.length-1,S.era+1),true)}
+    if(e.key==="ArrowRight"&&!S.all){stopPlay();setEra(Math.max(0,S.era-1),true)}
+    if(e.key==="Escape"){$("#card").hidden=true;if(S.grp){S.grp=null;applyFilter()}}});
+}
+
+/* ---------------- intro globe ---------------- */
+function startIntro(countries){
+  const cv=$("#globe"),ctx=cv.getContext("2d");let w,h,dpr=devicePixelRatio||1;
+  const stars=Array.from({length:420},()=>[Math.random(),Math.random(),Math.random()]);
+  const fit=()=>{w=innerWidth;h=innerHeight;cv.width=w*dpr;cv.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)};fit();addEventListener("resize",fit);
+  const gp=d3.geoOrthographic().clipAngle(90),gpath=d3.geoPath(gp,ctx),oman=countries.features.find(f=>f.properties.name==="Oman");
+  const routes=DATA.features.filter(f=>f.coords.length>1&&f.kind!=="arc");
+  const arcs=DATA.features.filter(f=>f.kind==="arc");
+  let rot=[-20,-12],scale=0,fly=null,done=false,T0=performance.now();
+  function draw(t){
+    if(done)return;
+    const base=Math.min(w,h)*.36;
+    if(fly){const p=Math.min(1,(t-fly.t0)/2600),e=d3.easeCubicInOut(p);rot=d3.interpolate(fly.r0,[-57,-21])(e);scale=base*(1+e*5.5);if(p>=1){finish();return}}
+    else{rot=[rot[0]-.06,rot[1]];scale=base}
+    gp.rotate(rot).scale(scale).translate([w/2,h*.40]);
+    ctx.clearRect(0,0,w,h);ctx.fillStyle="#02040A";ctx.fillRect(0,0,w,h);
+    stars.forEach(([x,y,z])=>{ctx.globalAlpha=.25+z*.6;ctx.fillStyle="#cfe6ff";ctx.fillRect(x*w,y*h,z*1.6,z*1.6)});ctx.globalAlpha=1;
+    const g=ctx.createRadialGradient(w/2,h*.40,scale*.9,w/2,h*.40,scale*1.25);g.addColorStop(0,"rgba(63,224,197,.35)");g.addColorStop(1,"rgba(63,224,197,0)");ctx.fillStyle=g;ctx.beginPath();ctx.arc(w/2,h*.40,scale*1.25,0,7);ctx.fill();
+    ctx.beginPath();gpath({type:"Sphere"});ctx.fillStyle="#071326";ctx.fill();
+    ctx.beginPath();gpath(d3.geoGraticule10());ctx.strokeStyle="rgba(120,190,255,.08)";ctx.lineWidth=1;ctx.stroke();
+    ctx.beginPath();gpath(countries);ctx.fillStyle="#12233A";ctx.fill();ctx.strokeStyle="rgba(120,190,255,.25)";ctx.lineWidth=.6;ctx.stroke();
+    ctx.beginPath();gpath(oman);ctx.fillStyle="rgba(63,224,197,.55)";ctx.fill();ctx.shadowColor="#3FE0C5";ctx.shadowBlur=18;ctx.strokeStyle="#3FE0C5";ctx.lineWidth=1.4;ctx.stroke();
+    const ph=((t-T0)/1800)%1;
+    routes.forEach(f=>{ctx.beginPath();gpath({type:"LineString",coordinates:f.coords});ctx.strokeStyle=f.color;ctx.shadowColor=f.color;ctx.shadowBlur=10;ctx.lineWidth=1.6;ctx.setLineDash([]);ctx.stroke()});
+    arcs.forEach(f=>{ctx.beginPath();gpath({type:"LineString",coordinates:f.coords});ctx.strokeStyle=f.color;ctx.shadowColor=f.color;ctx.lineWidth=1.3;ctx.setLineDash([4,6]);ctx.lineDashOffset=-ph*40;ctx.stroke()});
+    ctx.setLineDash([]);ctx.shadowBlur=0;
+    requestAnimationFrame(draw);
+  }
+  function finish(){if(done)return;done=true;const I=$("#intro");I.classList.add("fade");setTimeout(()=>{I.hidden=true},RM?0:600);setEra(S.era,true);}
+  $("#go").onclick=()=>{if(RM){finish();return}$(".intro-copy").style.opacity=0;$(".intro-copy").style.transition="opacity .4s";fly={t0:performance.now(),r0:rot.slice()}};
+  $("#skip").onclick=finish;
+  if(["story","evidence","sources","about"].includes(location.hash.slice(1))){done=true;$("#intro").hidden=true;return}
+  requestAnimationFrame(draw);
+}
+</script>
+
+</body></html>
